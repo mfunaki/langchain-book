@@ -9,7 +9,7 @@ packages = [{include = "langchain_book"}]
 [tool.poetry.dependencies]
 python = "^3.10"
 openai = "^0.27.8"
-pypdf = "^3.11.1"
+pypdf = ">=3.11.1,<7.0.0"
 pymupdf = "^1.22.5"
 spacy = "^3.5.4"
 python-dotenv = "^1.0.0"
