@@ -1565,9 +1565,9 @@ openai==0.27.8 ; python_version >= "3.10" and python_version < "4.0" \
 openapi-schema-pydantic==1.2.4 ; python_version >= "3.10" and python_version < "4.0" \
     --hash=sha256:3e22cf58b74a69f752cc7e5f1537f6e44164282db2700cbbcd3bb99ddd065196 \
     --hash=sha256:a932ecc5dcbb308950282088956e94dea069c9823c84e507d64f6b622222098c
-opentelemetry-api==1.19.0 ; python_version >= "3.10" and python_version < "4.0" \
-    --hash=sha256:db374fb5bea00f3c7aa290f5d94cea50b659e6ea9343384c5f6c2bb5d5e8db65 \
-    --hash=sha256:dcd2a0ad34b691964947e1d50f9e8c415c32827a1d87f0459a72deb9afdf5597
+opentelemetry-api==1.45.2 ; python_version >= "3.10" and python_version < "4.0" \
+    --hash=sha256:2cbd737377e710ee740d261c94e93fa0f08e6d037c18f17513cc0a2d94479a34 \
+    --hash=sha256:d7b0008e21e5fd61cbe7a7f34ca3b6905a78ab677d9bc395e299359c75cda6b4
 opentelemetry-exporter-otlp-proto-common==1.19.0 ; python_version >= "3.10" and python_version < "4.0" \
     --hash=sha256:792d5496ecfebaf4f56b2c434c5e2823f88ffaeb5dcd272ea423b249fd52bded \
     --hash=sha256:c13d02a31dec161f8910d96db6b58309af17d92b827c64284bf85eec3f2d7297
