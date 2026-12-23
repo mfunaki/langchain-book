@@ -1900,9 +1900,9 @@ python-dateutil==2.8.2 ; python_version >= "3.10" and python_version < "4.0" \
 python-dotenv==1.0.0 ; python_version >= "3.10" and python_version < "4.0" \
     --hash=sha256:a8df96034aae6d2d50a4ebe8216326c61c3eb64836776504fcca410e5937a3ba \
     --hash=sha256:f5971a9226b701070a4bf2c38c89e5a3f0d64de8debda981d1db98583009122a
-python-engineio==4.5.1 ; python_version >= "3.10" and python_version < "4.0" \
-    --hash=sha256:67a675569f3e9bb274a8077f3c2068a8fe79cbfcb111cf31ca27b968484fe6c7 \
-    --hash=sha256:b167a1b208fcdce5dbe96a61a6ca22391cfa6715d796c22de93e3adf9c07ae0c
+python-engineio==4.13.2 ; python_version >= "3.10" and python_version < "4.0" \
+    --hash=sha256:8c101cd170e400dc4e970cd523325cde22df8fc25140953f379327055d701a6b \
+    --hash=sha256:a7732e99cfb7db6ed1aee31f18d7f73bbae086a92f31dee019bc646155d9684e
 python-graphql-client==0.4.3 ; python_version >= "3.10" and python_version < "4.0" \
     --hash=sha256:c5eb996702acf46110b352f61819c46065ea4f4f106158535cd471e66490b25e \
     --hash=sha256:fdbd03115dde8776db02e60414b83b018d7d95e5752d6d5fabf21c99265f5b9d
